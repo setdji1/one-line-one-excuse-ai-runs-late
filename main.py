@@ -6,7 +6,7 @@ for being late to work.
 """
 import os
 
-LINE = "Sorry I'm late \u2014 I was on time in a parallel conversation, but this one started without me."
+LINE = "Sorry I'm late \u2014 I was 98% confident this meeting started at 10."
 
 
 def main() -> None:
